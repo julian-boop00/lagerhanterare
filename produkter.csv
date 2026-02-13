@@ -1,0 +1,19 @@
+id,titel,beskrivning,inköpspris,utgångspris,marginal,lagersaldo
+1,PlayStation 5 Slim,Sony PlayStation 5 Slim med disc-läsare,4200.0,6490.0,35.3,12
+2,Xbox Series X,Microsoft Xbox Series X 1TB,3900.0,5790.0,32.6,8
+3,Nintendo Switch OLED,Nintendo Switch OLED-modell vit,2400.0,3790.0,36.7,15
+4,DualSense Trådlös Kontroller,Sony DualSense PS5-kontroller vit,450.0,749.0,39.9,25
+5,Xbox Wireless Controller,Microsoft Xbox trådlös kontroller svart,380.0,649.0,41.4,20
+6,Logitech G Pro X Superlight 2,Trådlös gaming-mus 60g,950.0,1590.0,40.3,18
+7,Razer DeathAdder V3,Ergonomisk trådlös gaming-mus,650.0,1090.0,40.4,14
+8,SteelSeries Apex Pro TKL,Mekaniskt TKL-tangentbord med OmniPoint-switchar,1400.0,2290.0,38.9,10
+9,Razer Huntsman V3 Pro,Analogt optiskt gaming-tangentbord,1600.0,2690.0,40.5,7
+10,NVIDIA GeForce RTX 4070,Grafikkort 12GB GDDR6X,4200.0,6490.0,35.3,6
+11,AMD Radeon RX 7800 XT,Grafikkort 16GB GDDR6,3400.0,5290.0,35.7,9
+12,Samsung Odyssey G7 32,32-tums curved gaming-monitor 240Hz,3800.0,5990.0,36.6,5
+13,HyperX Cloud III,Trådlöst gaming-headset med DTS,650.0,1099.0,40.9,22
+14,SteelSeries Arctis Nova Pro,Premium trådlöst gaming-headset med ANC,2200.0,3490.0,37.0,8
+15,Corsair RM850x,850W 80+ Gold modulärt nätaggregat,900.0,1490.0,39.6,11
+16,WD Black SN850X 1TB,NVMe M.2 SSD 7300MB/s,700.0,1190.0,41.2,30
+17,Secretlab Titan Evo,Ergonomisk gaming-stol med magnetiska kuddar,3200.0,5290.0,39.5,4
+18,Elgato Stream Deck MK.2,Streaming-kontroller med 15 LCD-knappar,900.0,1590.0,43.4,13
